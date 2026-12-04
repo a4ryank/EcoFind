@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoFind | Lost & Found</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Prevent authentication button flickering */
+
+        .nav-actions,
+        #hero-auth-buttons,
+        #hero-report-buttons {
+            visibility: hidden;
+        }
+
+        html.auth-ready .nav-actions,
+        html.auth-ready #hero-auth-buttons,
+        html.auth-ready #hero-report-buttons {
+            visibility: visible;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="logo-light.png" class="light-logo" alt="EcoFind">
+        <img src="logo-dark.png" class="dark-logo" alt="EcoFind">
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="lost-items.html">Lost Items</a>
+        <a href="found-items.html">Found Items</a>
+        <a href="about.html">About</a>
+        <a href="feedback.html">Feedback</a>
+    </div>
+
+    <div class="nav-actions">
+
+        <button id="theme-toggle">🌙</button>
+
+        <div class="user-nav" id="user-nav">
+
+            <a href="chat.html" class="chat-btn" aria-label="Messages">
+
+                <svg class="chat-icon"
+                     xmlns="http://www.w3.org/2000/svg"
+                     width="25"
+                     height="25"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8
+                    8.5 8.5 0 0 1-7.6 4.7
+                    8.38 8.38 0 0 1-3.8-.9
+                    L3 21l1.9-5.7
+                    a8.38 8.38 0 0 1-.9-3.8
+                    8.5 8.5 0 0 1 4.7-7.6
+                    8.38 8.38 0 0 1 3.8-.9h.5
+                    a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+
+                <span class="notification-badge"
+                      id="notification-badge"
+                      style="display: none;"></span>
+
+            </a>
+
+            <a href="profile.html" class="profile-btn" id="profile-btn">
+                👤
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<main class="hero">
+
+    <span class="tag">🌿 A smarter way to reunite</span>
+
+    <h1>
+        Lost something?<br>
+        <span>Let's find it.</span>
+    </h1>
+
+    <p>
+        Report lost or found belongings through our smart reporting system.
+        Our authorized school team will review your report and help reunite
+        items with their rightful owners.
+    </p>
+
+
+    <!-- LOGGED OUT BUTTONS -->
+
+    <div class="hero-buttons" id="hero-auth-buttons">
+
+        <button class="lost-btn"
+                onclick="window.location.href='login.html'">
+            Login
+        </button>
+
+        <button class="found-btn" id="guest-btn">
+            Continue as Guest
+        </button>
+
+    </div>
+
+
+    <!-- LOGGED IN BUTTONS -->
+
+    <div class="hero-buttons"
+         id="hero-report-buttons"
+         style="display: none;">
+
+        <button class="lost-btn"
+                onclick="window.location.href='report.html?type=lost'">
+            I Lost Something
+        </button>
+
+        <button class="found-btn"
+                onclick="window.location.href='report.html?type=found'">
+            I Found Something
+        </button>
+
+    </div>
+
+</main>
+
+
+<script type="module" src="auth.js"></script>
+<script src="script.js"></script>
+<script type="module" src="unread.js"></script>
+
+</body>
+</html>

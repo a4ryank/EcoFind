@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Found Items | EcoFind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="logo-light.png" class="light-logo" alt="EcoFind">
+        <img src="logo-dark.png" class="dark-logo" alt="EcoFind">
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="lost-items.html">Lost Items</a>
+        <a href="found-items.html">Found Items</a>
+        <a href="about.html">About</a>
+        <a href="feedback.html">Feedback</a>
+    </div>
+
+    <div class="nav-actions">
+
+        <button class="login-btn"
+            onclick="window.location.href='login.html'">
+            Login
+        </button>
+
+        <div class="user-nav" id="user-nav">
+
+            <a href="chat.html" class="chat-btn" aria-label="Messages">
+
+                <svg class="chat-icon"
+                     xmlns="http://www.w3.org/2000/svg"
+                     width="25" height="25"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8
+                    8.5 8.5 0 0 1-7.6 4.7
+                    8.38 8.38 0 0 1-3.8-.9
+                    L3 21l1.9-5.7
+                    a8.38 8.38 0 0 1-.9-3.8
+                    8.5 8.5 0 0 1 4.7-7.6
+                    8.38 8.38 0 0 1 3.8-.9h.5
+                    a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+
+                <span class="notification-badge"
+                      id="notification-badge"
+                      style="display: none;"></span>
+
+            </a>
+
+            <a href="profile.html" class="profile-btn" id="profile-btn">
+                👤
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<main class="lost-page">
+
+    <div class="lost-heading">
+        <span class="tag">🌿 EcoFind Reports</span>
+        <h1>Found Items</h1>
+        <p>Browse items found and reported by your community.</p>
+    </div>
+
+    <div class="search-actions">
+        <input type="text"
+               id="search-input"
+               placeholder="Search found items...">
+
+        <button id="filter-toggle" title="Filters">☰</button>
+    </div>
+
+    <div id="filter-panel" class="filter-panel">
+    <button class="active" data-filter="all">All Items</button>
+    <button data-filter="electronics">Electronics</button>
+    <button data-filter="bags">Bags</button>
+    <button data-filter="documents">Documents</button>
+    <button data-filter="others">Others</button>
+</div>
+
+    <section class="item-list">
+    <h2>Recent Reports</h2>
+    <div id="reports-container">
+        <p class="empty-message">Loading reports...</p>
+    </div>
+</section>
+
+</main>
+
+<script type="module" src="auth.js"></script>
+<script src="script.js"></script>
+<script type="module" src="reports.js"></script>
+<script type="module" src="unread.js"></script>
+
+</body>
+</html>

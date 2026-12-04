@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFind | My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="logo-light.png" class="light-logo" alt="EcoFind">
+        <img src="logo-dark.png" class="dark-logo" alt="EcoFind">
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="lost-items.html">Lost Items</a>
+        <a href="found-items.html">Found Items</a>
+        <a href="about.html">About</a>
+        <a href="feedback.html">Feedback</a>
+    </div>
+
+    
+    <div class="nav-actions">
+
+        <button class="login-btn" onclick="window.location.href='login.html'">
+            Login
+        </button>
+
+        <div class="user-nav" id="user-nav">
+
+            <a href="chat.html" class="chat-btn" aria-label="Messages">
+                <svg class="chat-icon"
+                     xmlns="http://www.w3.org/2000/svg"
+                     width="25" height="25"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8
+                    8.5 8.5 0 0 1-7.6 4.7
+                    8.38 8.38 0 0 1-3.8-.9
+                    L3 21l1.9-5.7
+                    a8.38 8.38 0 0 1-.9-3.8
+                    8.5 8.5 0 0 1 4.7-7.6
+                    8.38 8.38 0 0 1 3.8-.9h.5
+                    a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+
+                <span class="notification-badge"
+                      id="notification-badge"
+                      style="display: none;"></span>
+            </a>
+
+            <a href="profile.html" class="profile-btn" id="profile-btn">
+                👤
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<main class="profile-page">
+
+    <div class="profile-heading">
+        <h1>My <span>Profile</span></h1>
+        <p>Manage your EcoFind account and preferences.</p>
+    </div>
+
+    <section class="profile-card">
+
+        <div class="profile-top">
+
+            <div class="profile-avatar">👤</div>
+
+            <div class="profile-user">
+                <h2 id="profile-name">Loading...</h2>
+                <span class="profile-status" id="profile-status">
+                    Checking Account...
+                </span>
+                <p class="guest-id" id="guest-id">
+                    Account ID: Loading...
+                </p>
+            </div>
+
+        </div>
+
+        <div class="profile-divider"></div>
+
+        <div class="profile-section-heading">
+            <h3>Profile Settings</h3>
+            <span>3 Features</span>
+        </div>
+
+        <div class="profile-options">
+
+            <div class="profile-option">
+                <div class="option-icon">🖼️</div>
+                <div class="option-info">
+                    <h4>Profile Picture</h4>
+                    <p>Customize your profile photo</p>
+                </div>
+                <span class="locked-label" id="picture-access">🔒 Locked</span>
+            </div>
+
+            <div class="profile-option">
+                <div class="option-icon">✏️</div>
+                <div class="option-info">
+                    <h4>Display Name</h4>
+                    <p>Change your profile name</p>
+                </div>
+                <span class="locked-label" id="name-access">🔒 Locked</span>
+            </div>
+
+            <div class="profile-option">
+                <div class="option-icon">⚙️</div>
+                <div class="option-info">
+                    <h4>Account Settings</h4>
+                    <p>Manage your account information</p>
+                </div>
+                <span class="locked-label" id="settings-access">🔒 Locked</span>
+            </div>
+
+        </div>
+
+        <div class="profile-divider"></div>
+
+        <div class="profile-section-heading">
+            <h3>Your Activity</h3>
+        </div>
+
+        <div class="activity-grid single-activity">
+
+            <div class="activity-card">
+                <span class="activity-icon">📦</span>
+                <h4>Reported Items</h4>
+                <p>Manage your lost and found reports.</p>
+                <span class="activity-access">Account Access</span>
+            </div>
+
+        </div>
+
+        <div class="profile-promo" id="profile-promo">
+
+            <div class="promo-icon">🌿</div>
+
+            <h3>Unlock Your EcoFind Experience!</h3>
+
+            <p>
+                Create an account to customize your profile,
+                manage your activity and enjoy additional features.
+                Your guest data can stay with you when you upgrade.
+            </p>
+
+            <div class="profile-promo-buttons">
+
+                <button onclick="window.location.href='sign-up.html'">
+                    Create Account
+                </button>
+
+                <a href="login.html" class="profile-login-btn">
+                    Login
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="profile-logout">
+            <button class="logout-btn" id="logout-btn">
+                Logout
+            </button>
+        </div>
+
+    </section>
+
+</main>
+
+<script type="module" src="auth.js"></script>
+<script src="script.js"></script>
+<script type="module" src="unread.js"></script>
+
+</body>
+</html>
